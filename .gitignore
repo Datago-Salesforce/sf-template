@@ -1,0 +1,20 @@
+# Salesforce CLI
+.sfdx/
+.sf/
+.localdevserver/
+deploy-options.json
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node / LWC
+node_modules/
+coverage/
+npm-debug.log*
+
+# Segredos
+.env
+*.key

@@ -1,0 +1,26 @@
+# Arquivos que NUNCA entram em commit nem em deploy (DevOps Center e CLI)
+
+# Configuracoes locais e de IDE
+package.xml
+**/jsconfig.json
+**/.eslintrc.json
+**/__tests__/**
+.sfdx/
+.sf/
+.vscode/
+.localdevserver/
+
+# Profiles: acesso so via Permission Set (ver docs/CONVENCOES.md)
+**/profiles/**
+**/*.profile-meta.xml
+
+# Metadados que mudam sozinhos na org e geram conflito
+**/appMenus/**
+**/*.appMenu-meta.xml
+**/settings/**
+**/*.settings-meta.xml
+
+# Usuarios e dados especificos de ambiente
+**/*.namedCredential-meta.xml
+**/*.connectedApp-meta.xml
+**/*.authprovider-meta.xml

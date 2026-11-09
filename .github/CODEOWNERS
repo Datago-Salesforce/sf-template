@@ -1,0 +1,9 @@
+# Toda mudança exige revisão do time de arquitetura.
+# Só tem efeito com branch protection ativa (GitHub Team ou superior).
+*                       @Datago-Salesforce/arquitetos
+
+# Pontos sensíveis: revisão obrigatoria mesmo que a regra geral mude
+/force-app/main/default/classes/          @Datago-Salesforce/arquitetos
+/force-app/main/default/permissionsets/   @Datago-Salesforce/arquitetos
+/sfdx-project.json                        @Datago-Salesforce/arquitetos
+/.forceignore                             @Datago-Salesforce/arquitetos
